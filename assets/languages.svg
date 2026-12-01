@@ -13,7 +13,7 @@ text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
 </style>
 <rect x=".5" y=".5" width="759" height="349" rx="16" fill="#0d1117" stroke="#30363d"/>
 <text x="32" y="46" class="t">Languages across my public repos</text>
-<text x="32" y="68" class="s">Share of code in 7 public repos, counted Nov 2026</text>
+<text x="32" y="68" class="s">Share of code in 7 public repos, counted Dec 2026</text>
 <circle cx="150" cy="190" r="72" fill="none" stroke="#4b8bbe" stroke-width="28" stroke-dasharray="161.42 290.96" stroke-dashoffset="-0.00" transform="rotate(-90 150 190)"/>
 <circle cx="150" cy="190" r="72" fill="none" stroke="#f1e05a" stroke-width="28" stroke-dasharray="155.15 297.24" stroke-dashoffset="-163.42" transform="rotate(-90 150 190)"/>
 <circle cx="150" cy="190" r="72" fill="none" stroke="#3178c6" stroke-width="28" stroke-dasharray="82.27 370.12" stroke-dashoffset="-320.57" transform="rotate(-90 150 190)"/>
