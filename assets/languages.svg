@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" role="img" aria-label="Language share across public repositories: Python 36%, JavaScript 35%, TypeScript 19%, CSS 9%, Other 1%">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" role="img" aria-label="Language share across public repositories: Python 40%, TypeScript 26%, JavaScript 26%, CSS 7%, Other 1%">
 <style>
 text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
 .t{font-size:21px;font-weight:700;fill:#e6edf3}
@@ -13,43 +13,43 @@ text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
 </style>
 <rect x=".5" y=".5" width="759" height="349" rx="16" fill="#0d1117" stroke="#30363d"/>
 <text x="32" y="46" class="t">Languages across my public repos</text>
-<text x="32" y="68" class="s">Share of code in 7 public repos, counted Dec 2026</text>
-<circle cx="150" cy="190" r="72" fill="none" stroke="#4b8bbe" stroke-width="28" stroke-dasharray="161.42 290.96" stroke-dashoffset="-0.00" transform="rotate(-90 150 190)"/>
-<circle cx="150" cy="190" r="72" fill="none" stroke="#f1e05a" stroke-width="28" stroke-dasharray="155.15 297.24" stroke-dashoffset="-163.42" transform="rotate(-90 150 190)"/>
-<circle cx="150" cy="190" r="72" fill="none" stroke="#3178c6" stroke-width="28" stroke-dasharray="82.27 370.12" stroke-dashoffset="-320.57" transform="rotate(-90 150 190)"/>
-<circle cx="150" cy="190" r="72" fill="none" stroke="#a371f7" stroke-width="28" stroke-dasharray="39.89 412.50" stroke-dashoffset="-404.84" transform="rotate(-90 150 190)"/>
-<circle cx="150" cy="190" r="72" fill="none" stroke="#8b949e" stroke-width="28" stroke-dasharray="3.65 448.74" stroke-dashoffset="-446.74" transform="rotate(-90 150 190)"/>
-<text x="150" y="190" class="big">671 KB</text>
+<text x="32" y="68" class="s">Share of code in 8 public repos, counted Dec 2026</text>
+<circle cx="150" cy="190" r="72" fill="none" stroke="#4b8bbe" stroke-width="28" stroke-dasharray="176.85 275.54" stroke-dashoffset="-0.00" transform="rotate(-90 150 190)"/>
+<circle cx="150" cy="190" r="72" fill="none" stroke="#3178c6" stroke-width="28" stroke-dasharray="117.52 334.87" stroke-dashoffset="-178.85" transform="rotate(-90 150 190)"/>
+<circle cx="150" cy="190" r="72" fill="none" stroke="#f1e05a" stroke-width="28" stroke-dasharray="115.64 336.75" stroke-dashoffset="-298.37" transform="rotate(-90 150 190)"/>
+<circle cx="150" cy="190" r="72" fill="none" stroke="#a371f7" stroke-width="28" stroke-dasharray="30.15 422.24" stroke-dashoffset="-416.01" transform="rotate(-90 150 190)"/>
+<circle cx="150" cy="190" r="72" fill="none" stroke="#8b949e" stroke-width="28" stroke-dasharray="2.23 450.16" stroke-dashoffset="-448.16" transform="rotate(-90 150 190)"/>
+<text x="150" y="190" class="big">898 KB</text>
 <text x="150" y="210" class="small">of code</text>
 <circle cx="308" cy="115" r="6" fill="#4b8bbe"/>
 <text x="322" y="120" class="lbl">Python</text>
 <rect x="420" y="106" width="220" height="12" rx="6" fill="#21262d"/>
 <rect x="420" y="106" width="220.0" height="12" rx="6" fill="#4b8bbe" class="bar" style="animation-delay:0.00s"/>
-<text x="652" y="117" class="pct">36.1%</text>
-<text x="704" y="117" class="sub">3 repos</text>
-<circle cx="308" cy="153" r="6" fill="#f1e05a"/>
-<text x="322" y="158" class="lbl">JavaScript</text>
+<text x="652" y="117" class="pct">39.5%</text>
+<text x="704" y="117" class="sub">4 repos</text>
+<circle cx="308" cy="153" r="6" fill="#3178c6"/>
+<text x="322" y="158" class="lbl">TypeScript</text>
 <rect x="420" y="144" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="420" y="144" width="211.6" height="12" rx="6" fill="#f1e05a" class="bar" style="animation-delay:0.12s"/>
-<text x="652" y="155" class="pct">34.7%</text>
+<rect x="420" y="144" width="147.0" height="12" rx="6" fill="#3178c6" class="bar" style="animation-delay:0.12s"/>
+<text x="652" y="155" class="pct">26.4%</text>
 <text x="704" y="155" class="sub">5 repos</text>
-<circle cx="308" cy="191" r="6" fill="#3178c6"/>
-<text x="322" y="196" class="lbl">TypeScript</text>
+<circle cx="308" cy="191" r="6" fill="#f1e05a"/>
+<text x="322" y="196" class="lbl">JavaScript</text>
 <rect x="420" y="182" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="420" y="182" width="113.4" height="12" rx="6" fill="#3178c6" class="bar" style="animation-delay:0.24s"/>
-<text x="652" y="193" class="pct">18.6%</text>
-<text x="704" y="193" class="sub">4 repos</text>
+<rect x="420" y="182" width="144.7" height="12" rx="6" fill="#f1e05a" class="bar" style="animation-delay:0.24s"/>
+<text x="652" y="193" class="pct">26.0%</text>
+<text x="704" y="193" class="sub">6 repos</text>
 <circle cx="308" cy="229" r="6" fill="#a371f7"/>
 <text x="322" y="234" class="lbl">CSS</text>
 <rect x="420" y="220" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="420" y="220" width="56.4" height="12" rx="6" fill="#a371f7" class="bar" style="animation-delay:0.36s"/>
-<text x="652" y="231" class="pct">9.3%</text>
-<text x="704" y="231" class="sub">4 repos</text>
+<rect x="420" y="220" width="39.5" height="12" rx="6" fill="#a371f7" class="bar" style="animation-delay:0.36s"/>
+<text x="652" y="231" class="pct">7.1%</text>
+<text x="704" y="231" class="sub">5 repos</text>
 <circle cx="308" cy="267" r="6" fill="#8b949e"/>
 <text x="322" y="272" class="lbl">Other</text>
 <rect x="420" y="258" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="420" y="258" width="7.6" height="12" rx="6" fill="#8b949e" class="bar" style="animation-delay:0.48s"/>
-<text x="652" y="269" class="pct">1.2%</text>
+<rect x="420" y="258" width="5.2" height="12" rx="6" fill="#8b949e" class="bar" style="animation-delay:0.48s"/>
+<text x="652" y="269" class="pct">0.9%</text>
 <text x="704" y="269" class="sub">5 repos</text>
-<text x="32" y="328" class="s">Groundwork, my largest project, is Python first.</text>
+<text x="32" y="328" class="s">Content-Factory, my largest project, is Python first.</text>
 </svg>
